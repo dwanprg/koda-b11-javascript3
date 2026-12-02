@@ -1,5 +1,5 @@
 // buatkan program konversi suhu dengan menggunakan if else
-const c = 0;
+const c = -274;
 const suhu = {
   rumus: [
     {
@@ -10,7 +10,7 @@ const suhu = {
   ],
 };
 
-if (c == 0) {
+if (c < -273.15) {
   console.log("Suhu tidak valid");
 } else {
   console.log(

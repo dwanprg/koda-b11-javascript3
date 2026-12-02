@@ -1,5 +1,5 @@
-//konversi suhu dengan menggunakan array dan object
-const c = 30;
+// buatkan program konversi suhu dengan menggunakan if else
+const c = 0;
 const suhu = {
   rumus: [
     {
@@ -9,14 +9,19 @@ const suhu = {
     },
   ],
 };
-console.log(
-  "Jika suhu hari ini adalah " +
-    c +
-    "°C, maka konversi nya adalah " +
-    suhu.rumus[0].f +
-    "°F, " +
-    suhu.rumus[0].r +
-    "°R, dan " +
-    suhu.rumus[0].k +
-    "°K.",
-);
+
+if (c == 0) {
+  console.log("Suhu tidak valid");
+} else {
+  console.log(
+    "Jika suhu hari ini adalah " +
+      c +
+      "°C, maka konversi nya adalah " +
+      suhu.rumus[0].f +
+      "°F, " +
+      suhu.rumus[0].r +
+      "°R, dan " +
+      suhu.rumus[0].k +
+      "°K.",
+  );
+}

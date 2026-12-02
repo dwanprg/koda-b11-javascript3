@@ -14,9 +14,6 @@ o3@{ shape: rect, label: "K : C + 273.15" }
 o4@{ shape: lean-r, label: "°C , °F, °R, °K" }
 s2@{ shape: framed-circle, label: "stop" }
 
-s-->i-->o1-->o4
-i-->o2-->o4
-i-->o3-->o4
-o4-->s2
+s-->i-->o1-->o2-->o3-->o4-->s2
 
 ```

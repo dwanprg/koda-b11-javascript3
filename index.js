@@ -25,3 +25,21 @@ if (c < -273.15) {
       "°K.",
   );
 }
+
+switch (true) {
+  case c < -273.15:
+    console.log("Suhu tidak valid");
+    break;
+  default:
+    console.log(
+      "Jika suhu hari ini adalah " +
+        c +
+        "°C, maka konversi nya adalah " +
+        suhu.rumus[0].f +
+        "°F, " +
+        suhu.rumus[0].r +
+        "°R, dan " +
+        suhu.rumus[0].k +
+        "°K.",
+    );
+}
